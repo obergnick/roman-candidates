@@ -1,0 +1,23 @@
+# version=2022
+# observatory
+! mpcCode 289
+! name Nancy Grace Roman Space Telescope
+# submitter
+! name N. Oberg
+# observers
+! name N. Oberg
+# measurers
+! name N. Oberg
+# telescope
+! design reflector
+! aperture 2.4
+! detector CMO
+# comment
+! line RD-A: unconfirmed single-night candidate. NOT submitted to the MPC.
+! line Position and velocity: Roman relative to geocentre, JPL Horizons -211.
+! line mag: F106 AB.
+trkSub|mode|stn|obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|mag  |rmsMag|band|sys    |ctr|pos1       |pos2       |pos3       |vel1     |vel2     |vel3     |remarks
+RDA   |CMO |289|2026-10-09T09:05:12.361Z|311.3988592|-19.9320411|0.033|0.033 |Gaia3 |24.71|0.14  |Y   |ICRF_KM|399|1424514.850|-236034.022|-285043.867|0.1009699|0.1059781|0.0975086|F106   
+RDA   |CMO |289|2026-10-09T09:51:10.319Z|311.3999928|-19.9316389|0.030|0.030 |Gaia3 |24.43|0.11  |Y   |ICRF_KM|399|1424793.106|-235741.451|-284774.697|0.1008144|0.1061873|0.0976869|F106   
+RDA   |CMO |289|2026-10-09T09:54:23.040Z|311.4000699|-19.9316216|0.039|0.039 |Gaia3 |24.63|0.14  |Y   |ICRF_KM|399|1424812.534|-235720.984|-284755.869|0.1008035|0.1062020|0.0976993|F106   
+RDA   |CMO |289|2026-10-09T11:02:14.140Z|311.4017370|-19.9310374|0.029|0.029 |Gaia3 |24.28|0.11  |Y   |ICRF_KM|399|1425222.447|-235287.995|-284357.589|0.1005737|0.1065120|0.0979630|F106   
