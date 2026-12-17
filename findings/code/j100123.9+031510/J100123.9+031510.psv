@@ -1,0 +1,23 @@
+# version=2022
+# observatory
+! mpcCode 289
+! name Nancy Grace Roman Space Telescope
+# submitter
+! name N. Oberg
+# observers
+! name N. Oberg
+# measurers
+! name N. Oberg
+# telescope
+! design reflector
+! aperture 2.4
+! detector CMO
+# comment
+! line Unconfirmed candidate, identity unresolved. NOT submitted to the MPC.
+! line mag: AB in the filter given in remarks; band is the nearest MPC code.
+trkSub |mode|stn|obsTime                 |ra         |dec      |rmsRA|rmsDec|astCat|mag  |rmsMag|band|sys    |ctr|pos1      |pos2       |pos3      |vel1      |vel2     |vel3     |remarks
+J100123|CMO |289|2026-12-15T06:15:39.135Z|150.3460845|3.2564791|0.031|0.031 |Gaia3 |24.80|0.11  |W   |ICRF_KM|399|-49982.676|1027417.566|623946.862|-0.5673889|0.0541294|0.0053663|F062   
+J100123|CMO |289|2026-12-15T06:39:58.645Z|150.3469697|3.2556020|0.033|0.033 |Gaia3 |24.18|0.11  |Y   |ICRF_KM|399|-50810.769|1027496.499|623954.613|-0.5673806|0.0539350|0.0052108|F106   
+J100123|CMO |289|2026-12-15T07:21:00.327Z|150.3484329|3.2541460|0.026|0.026 |Gaia3 |23.88|0.09  |J   |ICRF_KM|399|-52207.455|1027628.940|623967.150|-0.5673661|0.0536070|0.0049484|F129   
+J100123|CMO |289|2026-12-15T08:51:30.386Z|150.3516477|3.2509136|0.034|0.034 |Gaia3 |24.22|0.12  |H   |ICRF_KM|399|-55288.190|1027918.108|623992.468|-0.5673325|0.0528831|0.0043697|F158   
+J100123|CMO |289|2026-12-15T10:37:52.716Z|150.3554290|3.2471454|0.025|0.025 |Gaia3 |24.16|0.08  |W   |ICRF_KM|399|-58908.983|1028252.707|624018.097|-0.5672898|0.0520314|0.0036894|F087   
