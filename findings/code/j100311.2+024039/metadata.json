@@ -1,0 +1,29 @@
+{
+ "name": "J100311.2+024039",
+ "programs": [
+  1091
+ ],
+ "patch": "P00446",
+ "run": "P00446_8_fast",
+ "candidate_key": "P00446_8_fast~2~150.79655~2.67762",
+ "observer": "Roman WFI",
+ "time_scale": "UTC",
+ "frame": "ICRS",
+ "detections": 4,
+ "exposure_ids": [
+  "r0109101004001002003_0003_wfi16_f062",
+  "r0109101008001001002_0003_wfi16_f158",
+  "r0109101008001003002_0003_wfi16_f146",
+  "r0109101008001004003_0003_wfi16_f087"
+ ],
+ "filters": [
+  "F062",
+  "F087",
+  "F146",
+  "F158"
+ ],
+ "start": "2026-12-15T06:15:39.135",
+ "end": "2026-12-15T10:37:52.716",
+ "positions": "positions.csv",
+ "positions_sha256": "1f2cd54e434e10ca9fdb7bd20dd33805e6bb6aad31be0b8cbc4f1cfbe8174b37"
+}
